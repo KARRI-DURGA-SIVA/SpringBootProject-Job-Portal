@@ -43,6 +43,6 @@ npm run dev
 - JWT registration and login.
 - Role-based API authorization.
 - Companies, jobs, resumes, and applications APIs.
-- Job search endpoint with Redis cache annotation.
+- Job search and added search bar endpoint with Redis cache annotation.
 - React dashboard with job search, role panels, and API fallback data.
 - Docker Compose for frontend, backend, PostgreSQL, and Redis.
