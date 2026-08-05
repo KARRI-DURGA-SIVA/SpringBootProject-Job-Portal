@@ -4,7 +4,8 @@ A full-stack job portal starter built with React, TypeScript, Vite, Tailwind CSS
 
 ## Structure
 
-```text
+text
+
 job-portal
 ├── frontend-react
 ├── backend-springboot
